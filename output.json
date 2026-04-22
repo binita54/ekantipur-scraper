@@ -1,0 +1,39 @@
+{
+  "entertainment_news": [
+    {
+      "title": "मान्छे हो महिला : सडकबाट उठेको आवाज बहसको केन्द्रमा",
+      "author": "रीना मोक्तान",
+      "image_url": "https://ekantipur.com/assets/images/kantipur-logo.svg",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "नेवा: लयमा 'अप्वः मिसा'को गर्जन",
+      "author": "मोक्षदा थापा",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/thumb-2042026090825-1000x0.png&w=701&h=0",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "कथा नयाँ, वाचन पुरानै",
+      "author": "रीना मोक्तान",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/pahad-1642026011029-1000x0.png&w=701&h=0",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "प्रकाश दुतराजले 'मनमाया'मा झल्काउन खोजेको नेवारी संस्कृति",
+      "author": "समर्पण श्री",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/prakash-2-1642026102312-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "अब निर्देशनतिर जान चाहन्छु : राजेश हमाल",
+      "author": "कृष्णप्रसाद गौतम",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/miscellaneous/photo-rajesh-hamal-1342026053045-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन"
+    }
+  ],
+  "cartoon_of_the_day": {
+    "title": "अविनको ठूलो कार्टुन",
+    "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2022/third-party/editorial-cartoon-kantipur-830101-1342026071311-1000x0.jpg&w=601&h=0",
+    "author": null
+  }
+}
